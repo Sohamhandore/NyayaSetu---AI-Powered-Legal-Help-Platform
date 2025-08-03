@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+python-multipart
+requests
+# Advanced dependencies - install as needed
+# firebase-admin
+# langchain
